@@ -4,9 +4,11 @@
 
 
 **For Bold**
+
 __This is also Bold__
 
 *Italic*
+
 _This is also Italic_
 
 ~~Strikethrough~~
